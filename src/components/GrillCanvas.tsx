@@ -82,8 +82,8 @@ export const GrillCanvas: React.FC<GrillCanvasProps> = ({
   const getGeometry = (canvas: HTMLCanvasElement) => {
     const rect = canvas.getBoundingClientRect();
     const cx = rect.width * 0.5;
-    const cy = rect.height * 0.52;
-    const radius = Math.min(rect.width * 0.455, rect.height * 0.445);
+    const cy = rect.height * 0.54;
+    const radius = Math.min(rect.width * 0.435, rect.height * 0.41);
     return { w: rect.width, h: rect.height, cx, cy, radius };
   };
 

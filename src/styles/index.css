@@ -102,6 +102,10 @@ button:active {
   gap: 14px;
 }
 
+.home-screen > * {
+  flex-shrink: 0;
+}
+
 .home-header {
   display: flex;
   align-items: center;
@@ -139,15 +143,16 @@ button:active {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--parchment);
+  flex-shrink: 0;
 }
 
 .profile-chip input {
   background: transparent;
   border: none;
   color: var(--parchment);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
-  width: 96px;
+  width: 118px;
   outline: none;
   font-family: inherit;
   user-select: text;
@@ -155,6 +160,7 @@ button:active {
 
 .hero-card {
   position: relative;
+  flex-shrink: 0;
   border-radius: 18px;
   padding: 16px;
   background:
@@ -552,18 +558,20 @@ button:active {
 
 .serve-zone-hint {
   position: absolute;
-  top: 6px;
+  top: 5px;
   left: 50%;
   transform: translateX(-50%);
-  padding: 4px 12px;
+  padding: 3px 11px;
   border-radius: 999px;
-  background: rgba(25, 14, 9, 0.78);
+  background: rgba(25, 14, 9, 0.84);
   border: 1px solid rgba(231, 181, 82, 0.45);
-  font-size: 0.65rem;
+  font-size: 0.61rem;
   font-weight: 700;
   color: var(--gold);
+  white-space: nowrap;
   pointer-events: none;
-  opacity: 0.88;
+  opacity: 0.92;
+  z-index: 3;
 }
 
 .rotate-fab {
@@ -657,8 +665,8 @@ button:active {
 
 .cut-card {
   flex: 0 0 auto;
-  width: 68px;
-  padding: 6px 5px 5px;
+  width: 74px;
+  padding: 6px 4px 5px;
   border-radius: 11px;
   background: linear-gradient(180deg, #f7ecd5 0%, #e5d2ac 100%);
   color: var(--ink-dark);
@@ -679,16 +687,21 @@ button:active {
 
 .cut-card-ja {
   font-family: var(--font-display);
-  font-size: 0.65rem;
+  font-size: 0.58rem;
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1.15;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .cut-card-en {
-  font-size: 0.6rem;
+  font-size: 0.59rem;
   font-weight: 700;
   color: #5c3a24;
   line-height: 1.05;
+  white-space: nowrap;
 }
 
 .cut-card-badge {
@@ -726,11 +739,11 @@ button:active {
 .controls-row {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
 }
 
 .utensil-switch {
-  flex: 1.45;
+  flex: 1.65;
   display: flex;
   background: rgba(12, 7, 4, 0.72);
   border: 1px solid var(--wood-border);
@@ -743,13 +756,14 @@ button:active {
   flex: 1;
   border-radius: 9px;
   padding: 7px 4px;
-  font-size: 0.66rem;
+  font-size: 0.62rem;
   font-weight: 800;
   color: var(--ink-muted);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 2px;
+  white-space: nowrap;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
